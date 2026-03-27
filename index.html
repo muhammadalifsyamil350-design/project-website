@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Web #4</title>
+ 
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: teal;
+            text-align: center;
+            background-color: whitesmoke;
+        }
+        h1 {
+            color: orchid;
+        }
+
+        p {
+            font-size: 25px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: red;
+            color: white;
+            border: none;
+            border-radius: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+            color: turquoise;
+        }
+    </style>    
+</head>
+
+<body>
+
+    <h1>Halo! Perkenalkan nama saya Zellvian Saq😎</h1>
+    <p>Saya seorang pelajar yang sedang belajar pemrograman web dan bercita-cita menjadi developer🔥</p>
+
+    <button onclick="ubahTeks()">Klik Gw😎</button>
+        
+        <p id="pesan">
+        <script>
+            function ubahTeks() {
+                let teks = document.getElementById("pesan");
+                teks.innerHTML = "Anjay, Gw dah bisa web interaktif nihh!🔥";
+                teks .style.color = "cyan";
+            }
+        </script>
+</body>
+</html>
